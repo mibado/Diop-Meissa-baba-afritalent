@@ -1,5 +1,4 @@
 # AfriTalent
-Projet fil rouge — Plateforme de mise en relation entre freelances africains et
-clients.
-Auteur : Prenom NOM
-Promotion : L2 Web — ISI
+Projet afritalents — Plateforme fictive de mise en relation entre freelances tech et entreprises
+Auteur : Meissa baba diop
+Promotion : L1 IAGE — ISI
